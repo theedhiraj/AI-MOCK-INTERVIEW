@@ -39,3 +39,22 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+
+// add by gpt 
+
+# Ignore node_modules
+node_modules/
+
+# Ignore environment files
+.env
+.env.local
+
+# Ignore build outputs
+.next/
+dist/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
